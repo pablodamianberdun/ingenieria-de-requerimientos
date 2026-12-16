@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turnos médicos en Salud Plena · Pablo Damián Berdun</title>
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body id="top">
+<header><div class="wrap bar"><a href="../index.html" class="brand"><b>IR</b> Ingeniería de Requerimientos</a><span>UAI &nbsp; / &nbsp; Lomas de Zamora</span></div></header>
+<main class="wrap"><article>
+    <a class="back" href="../index.html#actividades">← Todas las actividades</a>
+    <div class="meta">15 sep 2026 &nbsp; / &nbsp; Prácticas &nbsp;·&nbsp; Grupo 7</div>
+    <h1>Turnos médicos en Salud Plena</h1><p class="lead">Seguimos una necesidad desde la entrevista hasta la prueba que evita asignar dos veces el mismo turno. Después analizamos las cancelaciones en línea.</p>
+    <div class="authors">Integrantes del Grupo 7 · Pablo Damián Berdun, Nahuel Agustín Barbato, Tomás Eduardo Colombo y Franco Da Ressurreicao.</div>
+    <h2>El problema</h2><p>El sanatorio Salud Plena administra actualmente los turnos médicos de forma manual (agenda en papel y llamadas telefónicas). Esto genera problemas:</p>
+<p>Pacientes que llegan y descubren que su turno fue asignado dos veces.</p>
+<p>Médicos que no reciben aviso cuando un paciente cancela.</p>
+<p>Largas filas para solicitar un turno en ventanilla.</p>
+<p>La dirección del sanatorio desea un sistema digital de gestión de turnos que permita organizar mejor las reservas y notificaciones.</p><h3>Parte 1 – Elicitación</h3>
+<h3>1. Stakeholders</h3>
+<p>Pacientes.</p>
+<p>Personal administrativo.</p>
+<p>Médicos.</p>
+<h3>2. Preguntas de elicitación</h3>
+<p>Cómo se asignan actualmente los turnos?</p>
+<p>Qué datos se necesitan para registrar un turno?</p>
+<p>Cómo se consulta la disponibilidad de los médicos?</p>
+<p>Qué sucede cuando un paciente cancela?</p>
+<p>Qué notificaciones deberían recibir pacientes y médicos?</p>
+<h3>3. Requerimientos</h3>
+<p>RF1 – Solicitud de turno: El sistema deberá permitir al paciente solicitar un turno seleccionando especialidad, médico, fecha y horario.</p>
+<p>RF2 – Disponibilidad: El sistema deberá mostrar los horarios disponibles y evitar la duplicación de turnos.</p>
+<p>RF3 – Gestión de turnos: El sistema deberá permitir al personal administrativo registrar, modificar, consultar y cancelar turnos.</p>
+<p>RF4 – Notificaciones: El sistema deberá notificar a pacientes y médicos cuando un turno sea registrado, modificado o cancelado.</p>
+<p>RNF1 – Disponibilidad: El sistema deberá estar disponible las 24 horas, excepto durante tareas de mantenimiento.</p>
+<p>RNF2 – Seguridad: El sistema deberá proteger los datos mediante autenticación y control de acceso.</p>
+<h3>Parte 2 – Especificación</h3>
+<h3>RF1 – Solicitud de turno</h3>
+<p>El sistema permitirá al paciente seleccionar especialidad, médico, fecha y horario disponible. Antes de confirmar, deberá verificar que el horario continúe libre.</p>
+<p>Precondición: El paciente debe estar identificado.</p>
+<p>Postcondición: El turno queda registrado y asociado al paciente y al médico.</p>
+<h3>RF2 – Control de disponibilidad</h3>
+<p>El sistema deberá consultar la agenda del médico y mostrar únicamente los horarios disponibles.</p>
+<p>Antes de registrar un turno deberá comprobar que no exista otro turno activo para el mismo médico, fecha y horario.</p>
+<h3>Parte 3 – Validación</h3>
+<h3>1. Técnicas de validación</h3>
+<p>Revisión con stakeholders: se revisarán los requerimientos con médicos, pacientes y administrativos para verificar que sean correctos y completos.</p>
+<p>Prototipado: se mostrarán pantallas de prueba del sistema para detectar errores o necesidades antes de desarrollar la versión final.</p>
+<h3>2. Feedback esperado</h3>
+<p>Del personal administrativo esperamos conocer si el sistema facilita la gestión de turnos, búsquedas y cancelaciones.</p>
+<p>De los pacientes esperamos conocer si el proceso de solicitud es claro, rápido y fácil de utilizar.</p>
+<h3>Parte 4 – Gestión de Requerimientos</h3>
+<h3>1. Trazabilidad</h3>
+<p>La necesidad de evitar turnos duplicados se relaciona con el RF2.</p>
+<p>La trazabilidad sería:</p>
+<p>Necesidad: evitar duplicación de turnos</p>
+<p>RF2: controlar disponibilidad</p>
+<p>Implementación: validar médico, fecha y horario antes de registrar</p>
+<p>Prueba: intentar registrar dos turnos iguales y verificar que el segundo sea rechazado.</p>
+<p>Así se puede conocer qué partes del sistema están relacionadas con cada requerimiento.</p>
+<h3>2. Cambio: cancelación de turnos en línea</h3>
+<p>El cambio se registraría como una solicitud de cambio, indicando su descripción, motivo e impacto.</p>
+<p>Luego se analizaría, aprobaría y se agregaría:</p>
+<p>RF5 – Cancelación de turno: El sistema deberá permitir al paciente cancelar en línea sus propios turnos.</p>
+<p>Este cambio afectaría principalmente a:</p>
+<p>RF2: el horario cancelado deberá volver a estar disponible.</p>
+<p>RF4: el médico deberá recibir una notificación de la cancelación.</p>
+<p>RF3: el personal administrativo deberá poder visualizar los turnos cancelados.</p>
+    <nav class="next" aria-label="Otras actividades"><a href="biblioteca.html">← Anterior<strong>Biblioteca de la facultad</strong></a><a href="bicicletas.html">Siguiente →<strong>Especificación de bicicletas compartidas</strong></a></nav>
+    </article></main>
+<footer class="wrap"><span>Pablo Damián Berdun · UAI</span><a href="#top">Volver arriba ↑</a></footer>
+</body></html>
